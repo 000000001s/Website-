@@ -1,0 +1,499 @@
+# Website-
+Cafe website design 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Urban Brew | Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">The Urban Brew ☕</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO THE URBAN BREW</p>
+
+            <h1>Where Every Cup<br>Feels Like Home</h1>
+
+            <p>
+                Fresh coffee, delicious bites, and cozy moments.
+                Your perfect café experience starts here.
+            </p>
+
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+        <p class="section-subtitle">
+            More than just coffee, it's an experience.
+        </p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div class="service-icon">☕</div>
+                <h3>Fresh Coffee</h3>
+                <p>Freshly brewed coffee made with quality ingredients.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🍰</div>
+                <h3>Bakery & Desserts</h3>
+                <p>Delicious cakes, pastries, and sweet treats.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🛋️</div>
+                <h3>Cozy Ambience</h3>
+                <p>A comfortable place to relax, work, and meet friends.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2>Our Special Menu</h2>
+        <p class="section-subtitle">
+            Taste the happiness in every bite.
+        </p>
+
+        <div class="menu-container">
+
+            <!-- Coffee -->
+            <div class="menu-card">
+                <div class="menu-image">☕</div>
+                <h3>Hot Coffee</h3>
+                <p>Rich and aromatic freshly brewed coffee.</p>
+                <span>₹120</span>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-image">🥤</div>
+                <h3>Cold Coffee</h3>
+                <p>Chilled creamy coffee with a refreshing taste.</p>
+                <span>₹150</span>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-image">🍵</div>
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk and rich foam.</p>
+                <span>₹140</span>
+            </div>
+
+            <!-- Snacks -->
+            <div class="menu-card">
+                <div class="menu-image">🥪</div>
+                <h3>Grilled Sandwich</h3>
+                <p>Fresh and crispy grilled sandwich.</p>
+                <span>₹180</span>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-image">🍕</div>
+                <h3>Cheese Pizza</h3>
+                <p>Delicious cheesy pizza with a crispy crust.</p>
+                <span>₹220</span>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-image">🍟</div>
+                <h3>French Fries</h3>
+                <p>Golden crispy fries served hot.</p>
+                <span>₹100</span>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-card">
+                <div class="menu-image">🍰</div>
+                <h3>Chocolate Cake</h3>
+                <p>Rich chocolate cake for sweet cravings.</p>
+                <span>₹160</span>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-image">🍩</div>
+                <h3>Chocolate Donut</h3>
+                <p>Soft donut covered with chocolate glaze.</p>
+                <span>₹90</span>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-image">🍦</div>
+                <h3>Vanilla Ice Cream</h3>
+                <p>Classic creamy vanilla ice cream.</p>
+                <span>₹80</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>About The Urban Brew</h2>
+
+            <p>
+                The Urban Brew is a concept café created for coffee lovers.
+                Our vision is to bring people together through great coffee,
+                delicious food, and a warm atmosphere.
+            </p>
+
+            <p>
+                Whether you're catching up with friends, working on your
+                next big idea, or enjoying some me-time, we make every
+                moment special.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Visit Our Café</h2>
+
+        <p>Come and enjoy your favorite coffee with us.</p>
+
+        <p>📍 Location: Your City, India</p>
+        <p>📞 Contact: +91 XXXXX XXXXX</p>
+        <p>✉️ Email: hello@theurbanbrew.com</p>
+
+        <a href="#home" class="btn">Back to Home</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 The Urban Brew | Designed with ❤️
+        </p>
+        <p>Portfolio Project | HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Universal CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f3ed;
+    color: #3e2723;
+}
+
+/* Navbar */
+header {
+    background-color: #3e2723;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #f5d6a5;
+    font-size: 24px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f5d6a5;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+        linear-gradient(
+            rgba(35, 20, 15, 0.75),
+            rgba(35, 20, 15, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: #f5d6a5;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #c08b55;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #8d5e36;
+    transform: translateY(-3px);
+}
+
+/* Section Headings */
+section h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 45px;
+}
+
+/* Services */
+.services {
+    padding: 80px 8%;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #777;
+    line-height: 1.7;
+}
+
+/* Menu */
+.menu {
+    background-color: #eee3d5;
+    padding: 80px 8%;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+
+.menu-image {
+    font-size: 65px;
+    background-color: #f8f3ed;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.menu-card h3 {
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.menu-card span {
+    color: #a66b36;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* About */
+.about {
+    padding: 80px 8%;
+    background-color: #3e2723;
+    color: white;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about h2 {
+    color: #f5d6a5;
+    margin-bottom: 30px;
+}
+
+.about p {
+    line-height: 1.9;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #eee;
+}
+
+/* Contact */
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px 0;
+    color: #666;
+}
+
+.contact .btn {
+    margin-top: 25px;
+}
+
+/* Footer */
+footer {
+    background-color: #241512;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .service-container,
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .service-container,
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+}
